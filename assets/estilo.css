@@ -111,3 +111,5 @@ footer p{max-width:1180px;margin:0 auto 6px}
 .archivo ul.portadas{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px}
 .archivo .portadas li a{display:block;padding:0;background:none;border:0;border-radius:0}
 .archivo .portadas li a:hover strong{color:var(--coral)}
+.num-links{margin:4px 0 0;font:600 13px "Helvetica Neue",Arial,sans-serif;line-height:1.6}
+.archivo .portadas .num-links a{display:inline;padding:0;background:none;border:0;color:#4f5a12;text-decoration:underline;text-decoration-color:var(--verde-claro);font:inherit}
