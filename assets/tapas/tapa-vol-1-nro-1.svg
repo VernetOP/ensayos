@@ -113,8 +113,9 @@
 <path d="M308,330 A55,55 0 0 1 308,440 A40,55 0 0 0 308,330Z" fill="#7b5ea7" opacity=".85"/>
 <circle cx="300" cy="385" r="9" fill="#f3a93c" opacity="1"/>
 <text x="40" y="70" font-family="Georgia,serif" font-size="58" font-weight="700" letter-spacing="9" fill="#23242a">ENSAYOS</text>
-<text x="42" y="96" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#23242a" opacity=".8">Revista de Psicodrama, Sociodrama, Teatro, Sociometría y Psicoterapia de Grupo</text>
-<rect x="40" y="110" width="520" height="3" fill="#7b5ea7"/>
+<text x="42" y="92" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#23242a" opacity=".8">Revista de Psicodrama, Sociodrama,</text>
+<text x="42" y="108" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#23242a" opacity=".8">Teatro, Sociometría y Psicoterapia de Grupo</text>
+<rect x="40" y="118" width="520" height="3" fill="#7b5ea7"/>
 <text x="560" y="140" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#23242a">Vol. 1 · Nro. 1</text>
 <text x="560" y="160" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#23242a" opacity=".8">septiembre de 2026</text>
 <rect x="0" y="606" width="600" height="234" fill="#fbf7ef" opacity=".92"/>
