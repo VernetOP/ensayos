@@ -1,2 +1,5 @@
-# ensayos
-Revista ENSAYOS de Psicodrama - sitio de acceso abierto a los artículos completos (ESA.VP)
+# Revista ENSAYOS de Psicodrama
+
+Sitio de acceso abierto a los artículos completos de la Revista ENSAYOS de Psicodrama (Escuela de Sociopsicodrama de las Américas (ESA.VP)).
+
+Publicado en https://ensayos.sociopsicodrama.com

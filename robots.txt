@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ensayos.sociopsicodrama.com/sitemap.xml
