@@ -116,3 +116,5 @@ footer p{max-width:1180px;margin:0 auto 6px}
 .invita{margin:10px 0 0;padding:14px 18px;background:#fff;border:1px solid var(--linea);border-left:5px solid var(--violeta);border-radius:0;font:15px/1.6 "Helvetica Neue",Arial,sans-serif;color:var(--tinta)}
 .invita p{margin:0 0 8px}
 .invita .btn{font-size:14px;padding:7px 14px}
+.invita .correo{font-size:14px;color:var(--gris);margin:4px 0 0}
+.copiar{font:600 12px "Helvetica Neue",Arial,sans-serif;border:1px solid var(--linea);background:#fff;border-radius:999px;padding:3px 10px;cursor:pointer;color:#4f5a12}

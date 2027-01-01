@@ -43,6 +43,7 @@
 </footer>
 <script>
 document.addEventListener('click',function(ev){var a=ev.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';if(a.target==='_blank'||h.startsWith('#')||h.startsWith('mailto:')||ev.ctrlKey||ev.metaKey)return;if(h.endsWith('.pdf')){var p=document.getElementById('procesando');p.classList.add('on');setTimeout(function(){p.classList.remove('on')},2500);return;}if(a.host===location.host){document.getElementById('procesando').classList.add('on');}});
+document.addEventListener('click',function(ev){var b=ev.target.closest('.copiar');if(!b)return;var t=b.getAttribute('data-c');(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Dirección copiada';},function(){b.textContent=t;});});
 window.addEventListener('pageshow',function(){document.getElementById('procesando').classList.remove('on')});
 </script>
 </body>
